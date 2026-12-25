@@ -1,6 +1,6 @@
 [build]
-  command = "npm run build"
-  publish = "dist"
+  command = "npm ci && npm run build"
+  publish = "entrepreneurs-diaries-supabase/entrepreneurs-diaries-supabase/dist"
 
 # SPA fallback so refreshes don't 404
 [[redirects]]

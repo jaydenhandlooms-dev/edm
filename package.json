@@ -1,0 +1,10 @@
+{
+  "name": "entrepreneurs-diaries-workspace",
+  "private": true,
+  "workspaces": [
+    "entrepreneurs-diaries-supabase/entrepreneurs-diaries-supabase"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=entrepreneurs-diaries"
+  }
+}
