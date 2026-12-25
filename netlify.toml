@@ -1,0 +1,4 @@
+# The app lives in a nested folder, so Netlify must build from there.
+# The build command, publish directory and redirects are in that folder's own netlify.toml.
+[build]
+  base = "entrepreneurs-diaries-supabase/entrepreneurs-diaries-supabase"

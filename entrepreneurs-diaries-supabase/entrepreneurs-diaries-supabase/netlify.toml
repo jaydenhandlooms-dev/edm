@@ -1,5 +1,7 @@
 [build]
-  command = "npm run build"
+  # Install first: preview builds do not install dependencies in this nested folder.
+  # --include=dev is needed because Vite is a dev dependency.
+  command = "npm install --include=dev && npm run build"
   publish = "dist"
 
 # SPA fallback so refreshes don't 404
