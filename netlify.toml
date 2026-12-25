@@ -1,0 +1,7 @@
+# The app lives in a nested folder, so tell Netlify where to find package.json.
+# "publish" is relative to "base". Redirects live in the netlify.toml in that folder.
+[build]
+  base = "entrepreneurs-diaries-supabase/entrepreneurs-diaries-supabase"
+  # Install here too: some builds only install dependencies at the repo root.
+  command = "npm install --include=dev && npm run build"
+  publish = "dist"
